@@ -1,5 +1,8 @@
 .venv
+__pycache__/
 dataset/
 dataset_processed/
 Perhitungan_Pengenalan_Wajah.xlsx
+Perhitungan_Manual_Lengkap.xlsx
+07_export_excel.py
 08_excel_manual_lengkap.py
