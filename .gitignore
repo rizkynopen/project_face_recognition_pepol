@@ -2,6 +2,9 @@
 __pycache__/
 dataset/
 dataset_processed/
+hasil/
+hasil_prediksi/
+uji_baru/
 Perhitungan_Pengenalan_Wajah.xlsx
 Perhitungan_Manual_Lengkap.xlsx
 07_export_excel.py
